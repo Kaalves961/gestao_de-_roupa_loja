@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VibeModa | Rede de Lojas Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="navbar container">
+            <a href="#" class="logo">Vibe<span>Moda</span></a>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#novidades">Novidades</a></li>
+                <li><a href="#lojas">Nossas Lojas</a></li>
+            </ul>
+            <div class="nav-icons">
+                <i class="fas fa-search" id="search-icon"></i>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag" id="cart-btn"></i>
+                    <span id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content container">
+            <h1>Sua Identidade, <br>Seu <span>Estilo</span>.</h1>
+            <p>Descubra as tendências urbanas e coleções exclusivas da maior rede de moda estilosa do país. Vista-se de atitude.</p>
+            <a href="#produtos" class="btn-action">Explorar Coleção <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <section class="products-section container" id="produtos">
+        <h2 class="section-title">Destaques da <span>Semana</span></h2>
+        
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?q=80&w=600&auto=format&fit=crop" alt="Calça Jeans Premium">
+                    <span class="tag-new">Novo</span>
+                </div>
+                <div class="product-info">
+                    <h3>Calça Jeans Premium Urban</h3>
+                    <p class="price">R$ 189,90</p>
+                    <button class="add-to-cart-btn" data-name="Calça Jeans Premium Urban" data-price="189.90">
+                        <i class="fas fa-cart-plus"></i> Adicionar
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=600&auto=format&fit=crop" alt="Camiseta Minimalist">
+                </div>
+                <div class="product-info">
+                    <h3>Camiseta Minimalist Off-White</h3>
+                    <p class="price">R$ 89,90</p>
+                    <button class="add-to-cart-btn" data-name="Camiseta Minimalist Off-White" data-price="89.90">
+                        <i class="fas fa-cart-plus"></i> Adicionar
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=600&auto=format&fit=crop" alt="Jaqueta Bomber">
+                    <span class="tag-discount">-20%</span>
+                </div>
+                <div class="product-info">
+                    <h3>Jaqueta Bomber Corta Vento</h3>
+                    <p class="price">R$ 249,90</p>
+                    <button class="add-to-cart-btn" data-name="Jaqueta Bomber Corta Vento" data-price="249.90">
+                        <i class="fas fa-cart-plus"></i> Adicionar
+                    </button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?q=80&w=600&auto=format&fit=crop" alt="Moletom Streetwear">
+                </div>
+                <div class="product-info">
+                    <h3>Moletom Streetwear Neon</h3>
+                    <p class="price">R$ 179,90</p>
+                    <button class="add-to-cart-btn" data-name="Moletom Streetwear Neon" data-price="179.90">
+                        <i class="fas fa-cart-plus"></i> Adicionar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <i class="fas fa-times" id="close-cart"></i>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <p class="empty-msg">Seu carrinho está vazio.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-container">
+                <span>Total:</span>
+                <span id="cart-total">R$ 0,00</span>
+            </div>
+            <button class="checkout-btn" onclick="alert('Compra finalizada com sucesso! (Simulação)')">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content container">
+            <p>&copy; 2026 VibeModa - Todos os direitos reservados.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
